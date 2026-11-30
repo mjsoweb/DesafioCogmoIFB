@@ -18,9 +18,9 @@ Dashboard web que apresenta o nível de rios (m) e a precipitação (mm/h) de tr
 ## 1. Deploy da aplicação
 
 | Item | Situação |
-| --- | --- |
-| Frontend publicado | **Não publicado.** A aplicação roda localmente (ver [seção 13](#13-execução-local)). |
-| API (n8n, produção) | Publicada. Endpoints na [seção 11](#11-integração-com-api-rest). |
+| :--- | :--- |
+| **Frontend publicado** | Publicado na Vercel: [https://desafio-cogmo-ifb-1.vercel.app/](https://desafio-cogmo-ifb-1.vercel.app/) |
+| **API (n8n, produção)** | Publicada. Endpoints na seção 11. |
 
 ## 2. Repositórios do projeto
 
